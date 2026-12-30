@@ -1,0 +1,13 @@
+PASS Blender 5.3.1 | embedded resources | no external paths
+PASS 06x04 | fins  168 | 21.60 x 12.26 m | left 28 right 28 deg | radius 0.20038 m
+PASS 06x05 | fins  210 | 21.60 x 15.26 m | left 28 right 28 deg | radius 0.20038 m
+PASS 04x05 | fins  140 | 14.40 x 15.26 m | left 28 right 28 deg | radius 0.20038 m
+PASS 04x05 | fins  140 | 14.40 x 15.26 m | left 0 right 0 deg | radius 0.20038 m
+PASS 06x04 | fins  168 | 21.60 x 12.26 m | left -48 right 28 deg | radius 0.20038 m
+PASS independent left zone, right zone and fixed assembly unchanged
+PASS 05x03 | fins  105 | 18.00 x 9.26 m | left -30 right 45 deg | radius 0.20038 m
+PASS 01x01 | fins    7 | 3.60 x 3.26 m | left -75 right -75 deg | radius 0.20038 m
+PASS 16x10 | fins 1120 | 57.60 x 30.26 m | left -75 right 75 deg | radius 0.20039 m
+PASS 06x04 | fins  168 | 21.60 x 12.26 m | left 28 right 28 deg | radius 0.20038 m
+PASS reset, all evaluated vertex coordinates within 0.1 mm
+PASS Sundial 1.0.0 | 9 evaluations
